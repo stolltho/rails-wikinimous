@@ -1,24 +1,24 @@
-# README
+# RailsWikinimous
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A simple wiki-style Rails application for creating and managing articles.
 
-Things you may want to cover:
+## Features
 
-* Ruby version
+- Create, edit, and delete articles
+- Bootstrap-styled interface with a dark navbar
+- Line-numbered content editor for articles
 
-* System dependencies
+## Getting Started
 
-* Configuration
+1. Clone the repository
+2. Run `bundle install`
+3. Run `rails db:migrate`
+4. Start the server with `rails server`
 
-* Database creation
+Visit `http://localhost:3000` to view the application.
 
-* Database initialization
+## Technologies
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+- Ruby on Rails
+- Bootstrap 5
+- SQLite (development)
